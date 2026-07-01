@@ -1,0 +1,12 @@
+# Terraform internal files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Terraform lock file (optional but usually committed)
+# If team project, keep it. Otherwise you can ignore.
+# .terraform.lock.hcl
+
+# Sensitive files
+terraform.tfvars
